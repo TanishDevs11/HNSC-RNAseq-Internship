@@ -17,7 +17,7 @@ Summer internship project &nbsp;·&nbsp; St. John's Research Institute, Bengalur
 [Source code](src/) &nbsp;·&nbsp;
 [Results](results/)
 
-Special Thanks to my Parents and my BestFriend **[Hemalakshmi.P](https://github.com/Hemapushparaj)**
+Special Thanks to my Parents and my Friend **[Hemalakshmi.P](https://github.com/Hemapushparaj)**
 
 </div>
 
